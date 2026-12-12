@@ -1,0 +1,23 @@
+# Full-quality audio is distributed separately from the Pages site.
+/release-assets/
+*.wav
+*.flac
+*.mp3
+
+# Local builds, tools and private configuration
+node_modules/
+coverage/
+tmp/
+*.log
+.env
+.env.*
+*.pem
+*.key
+.codex/
+.agents/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
